@@ -14,7 +14,6 @@ LIMIT_CASES = [
     (4, True, 72, True),  # example: normal team
     (3, True, 48, True),  # TC1: boundary at 48 hours - the sign-up closing rule allows a team exactly 48 hours before the start (minimum 3 members, one designer)
     (3, True, 47, False),  # TC2: one hour past the boundary - 47 hours before the start is past the sign-up closing rule, so the team cannot register
-    # add TC1 and TC2 here, one per line
 ]
 
 # team_status(members, hours_since_drop)  ->  "active", "waiting" or "cancelled"
@@ -22,7 +21,6 @@ SPECIAL_CASES = [
     (3, 5, "active"),  # example: team still has enough members
     (2, 23, "waiting"),  # TC3: just before the special rule - the team is short, and the 24 hours to find a new member are not over
     (2, 24, "cancelled"),  # TC4: exactly at the 24-hour limit - the 24 hours are over, so the team is cancelled
-    # add TC3 and TC4 here, one per line
 ]
 
 

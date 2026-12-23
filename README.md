@@ -18,6 +18,6 @@ Hackathon Team Sign-up is a rule checker for hackathon organisers that decides w
 
 ## Team
 
-- **Rakan Alzahrani — Product Owner & Software Developer:** Represents the user, defines the product vision and requirements, writes user stories, maintains the README, contributes to software development, and oversees the project implementation.
-- **Zaid Al-Zuwaid — QA Tester:** Identifies bugs, reports issues, tests functionality, and verifies that fixes work correctly.
-- **Ziyad Al-Yahyai — QA Engineer:** Designs and writes test cases in `test_rules.py`, evaluates test coverage, and performs regression testing after fixes.
+- **Rakan Alzahrani (`RKN-702`) — Product Owner and Software Developer:** Speaks for the user, leads the problem statement, requirements, user stories and README, and leads the design, the one-line bug fix and the `v1.0.0` release.
+- **Zaid Al-Zuwaid (`zaidooo290`) — QA Tester:** Finds bugs and reports them clearly. Leads bug discovery and the labelled bug issue.
+- **Ziyad Al-Yahyai (`250426-tech`) — QA Engineer:** Turns test cases into code in `test_rules.py` and re-tests after the fix.
