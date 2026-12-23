@@ -12,6 +12,8 @@ from rules import can_register, team_status
 # can_register(members, has_designer, hours_before_start)  ->  True or False
 LIMIT_CASES = [
     (4, True, 72, True),  # example: normal team
+    (3, True, 48, True),  # TC1: boundary at 48 hours - the sign-up closing rule allows a team exactly 48 hours before the start (minimum 3 members, one designer)
+    (3, True, 47, False),  # TC2: one hour past the boundary - 47 hours before the start is past the sign-up closing rule, so the team cannot register
     # add TC1 and TC2 here, one per line
 ]
 
