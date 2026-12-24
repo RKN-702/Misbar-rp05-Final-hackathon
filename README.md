@@ -22,3 +22,4 @@ Hackathon Team Sign-up is a rule checker for hackathon organisers that decides w
 - **Rakan Alzahrani (`RKN-702`) — Software Developer:** Leads the design, the one-line bug fix in `rules.py`, and the `v1.0.0` release.
 - **Zaid Al-Zuwaid (`zaidooo290`) — QA Tester:** Finds bugs and reports them clearly. Leads bug discovery and the labelled bug issue.
 - **Ziyad Al-Yahyai (`250426-tech`) — QA Engineer:** Turns test cases into code in `test_rules.py` and re-tests after the fix.
+- **Abdulaziz Al-Qahtani (`azzoooozzz`) — Software Developer:** Maintains the design, `rules.py` and releases.
