@@ -18,6 +18,8 @@ Hackathon Team Sign-up is a rule checker for hackathon organisers that decides w
 
 ## Team
 
+Team Misbar follows scenario A: hackathon team sign-up.
+
 - **Rakan Alzahrani (`RKN-702`) — Product Owner:** Speaks for the user and leads the problem statement, requirements, user stories and README.
 - **Zaid Al-Zuwaid (`zaidooo290`) — QA Tester:** Finds bugs and reports them clearly. Leads bug discovery and the labelled bug issue.
 - **Ziyad Al-Yahyai (`250426-tech`) — QA Engineer:** Turns test cases into code in `test_rules.py` and re-tests after the fix.
